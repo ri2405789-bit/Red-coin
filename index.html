@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>লাল কয়েন - নিবন্ধন ফর্ম</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .header {
+            background: #dc2626;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        .form-container {
+            padding: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #dc2626;
+        }
+
+        .submit-btn {
+            background: #dc2626;
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            transition: background 0.3s;
+        }
+
+        .submit-btn:hover {
+            background: #b91c1c;
+        }
+
+        .payment-info {
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        .payment-info h3 {
+            color: #dc2626;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .steps {
+            margin: 15px 0;
+        }
+
+        .step {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 10px;
+        }
+
+        .step-number {
+            background: #dc2626;
+            color: white;
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            margin-right: 10px;
+            flex-shrink: 0;
+        }
+
+        .warning {
+            background: #fef3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 8px;
+            padding: 15px;
+            margin-top: 20px;
+            text-align: center;
+            color: #856404;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 10px;
+            }
+            
+            .form-container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>লাল কয়েন ক্রয়</h1>
+            <p>নিবন্ধন ফর্ম এবং যাতায়াত ভাড়া</p>
+        </div>
+
+        <div class="form-container">
+            <form id="registrationForm">
+                <div class="form-group">
+                    <label for="fullName">পূর্ণ নাম</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">মোবাইল নম্বর</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">ইমেইল ঠিকানা</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">বাসার ঠিকানা</label>
+                    <input type="text" id="address" name="address" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="coinAmount">কয়েন সংখ্যা</label>
+                    <select id="coinAmount" name="coinAmount" required>
+                        <option value="">পছন্দ করুন</option>
+                        <option value="1">১ কয়েন</option>
+                        <option value="2">২ কয়েন</option>
+                        <option value="3">৩/২০ কয়েন</option>
+                        <option value="100">১০০ কয়েন</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-btn">নিবন্ধন সম্পন্ন করুন</button>
+            </form>
+
+            <div class="payment-info">
+                <h3>পেমেন্ট নির্দেশিকা</h3>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">১</div>
+                        <div>নগদ নম্বর: <strong>01859600382</strong> এ ১,২০০ টাকা পাঠান</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">২</div>
+                        <div>WhatsApp এ যোগাযোগ করুন: <strong>01859600382</strong></div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">৩</div>
+                        <div>আমাদের কম্পানির প্রতিনিধি খুব শিঘ্রই আপনার সাথে যোগাযোগ করবে </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="warning">
+                ⚠️ দয়া করে পেমেন্টের আগে সমস্ত তথ্য ভালোভাবে যাচাই করে নিন
+                আমরা ২ বছর লাল কয়েন এর ব্যবসা করে আসছি আলহামদুলিল্লাহ সততার সাথে সকল কাজ করতেছি 
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = {
+                fullName: document.getElementById('fullName').value,
+                phone: document.getElementById('phone').value,
+                email: document.getElementById('email').value,
+                address: document.getElementById('address').value,
+                coinAmount: document.getElementById('coinAmount').value
+            };
+
+            // ফর্ম ডেটা কনসোলে দেখানো (বাস্তবে সার্ভারে পাঠানো হবে)
+            console.log('Form Data:', formData);
+            
+            alert('ফর্ম জমা দেওয়া হয়েছে! দয়া করে উপরের পেমেন্ট নির্দেশিকা অনুসরণ করুন।');
+            
+            // ফর্ম রিসেট
+            this.reset();
+        });
+    </script>
+</body>
+</html>
